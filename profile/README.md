@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/logo.png" alt="ORKiPO logo" width="200">
+  <img src="logo.png" alt="ORKiPO logo" width="200">
 </p>
 
 <h1 align="center">Otwarte Repozytoria Kodu i Pomiary Oprogramowania</h1>
