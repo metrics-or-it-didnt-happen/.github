@@ -5,36 +5,36 @@
 <h1 align="center">Otwarte Repozytoria Kodu i Pomiary Oprogramowania</h1>
 
 <p align="center">
-  12 laboratoriow po 135 minut — od archeologii w git log, przez metryki zlozonosci cyklomatycznej, az po predykcje defektow z machine learningiem.
+  12 laboratoriów po 135 minut — od archeologii w git log, przez metryki złożoności cyklomatycznej, aż po predykcję defektów z machine learningiem.
 </p>
 
 ---
 
-## Jak korzystac z repozytoriow
+## Jak korzystać z repozytoriów
 
-Kazde laboratorium to osobne repozytorium w tej organizacji. Znajdziesz w nich:
+Każde laboratorium to osobne repozytorium w tej organizacji. Znajdziesz w nich:
 
-- **README.md** — instrukcja z zadaniami na dane zajecia
-- **prezentacja.pdf** — slajdy wprowadzajace do tematu
-- **requirements.txt** — zaleznosci Pythona (tam, gdzie sa potrzebne)
+- **README.md** — instrukcja z zadaniami na dane zajęcia
+- **prezentacja.pdf** — slajdy wprowadzające do tematu
+- **requirements.txt** — zależności Pythona (tam, gdzie są potrzebne)
 
 ### Workflow
 
 1. Sklonuj repozytorium danego laboratorium.
-2. Utworz branch o nazwie `labXX_nazwisko1_nazwisko2` (np. `lab03_kowalski_nowak`).
+2. Utwórz branch o nazwie `labXX_nazwisko1_nazwisko2` (np. `lab03_kowalski_nowak`).
 3. Pracuj na swoim branchu — branch `main` jest chroniony i nie przyjmuje pushy.
-4. Po zakonczeniu pracy wypchnij branch i utworz Pull Request do `main`.
+4. Po zakończeniu pracy wypchnij branch i utwórz Pull Request do `main`.
 
 ## Praca w parach
 
-- Na zajeciach pracujecie w **parach** (dwie osoby, jeden branch).
-- Oba nazwiska musza znalezc sie w nazwie brancha.
-- Oba osoby powinny miec commity w historii — commit tylko jednej osoby oznacza, ze druga nie pracowala.
-- Para jest stala przez caly semestr, chyba ze prowadzacy zdecyduje inaczej.
+- Na zajęciach pracujecie w **parach** (dwie osoby, jeden branch).
+- Oba nazwiska muszą znaleźć się w nazwie brancha.
+- Obie osoby powinny mieć commity w historii — commit tylko jednej osoby oznacza, że druga nie pracowała.
+- Para jest stała przez cały semestr, chyba że prowadzący zdecyduje inaczej.
 
 ## Stack technologiczny
 
-| Narzedzie | Wersja |
+| Narzędzie | Wersja |
 |-----------|--------|
 | Python | 3.10+ |
 | matplotlib | 3.9.2 |
